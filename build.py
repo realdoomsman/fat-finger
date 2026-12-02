@@ -124,6 +124,13 @@ def pick(d, *keys):
     return ""
 
 
+def outdated(f):
+    """made before the current character: older than brand/pfp.png by more than one render batch (a re-render writes
+    the poses, then the pfp, within seconds; memes come after it)."""
+    pfp = BRAND / "pfp.png"
+    return pfp.is_file() and f.stat().st_mtime < pfp.stat().st_mtime - 60
+
+
 def gallery(section):
     """[{src, file, title, alt, caption, w, h, thumb, view}] in manifest order, then any other numbered image files
     in the folder. src = the original (download), view = light webp for the big picture, thumb = webp for the grid."""
@@ -148,6 +155,9 @@ def gallery(section):
             entries.append((f, {}))
     out, keep, keep_t, keep_v = [], set(), set(), set()
     for f, d in entries:
+        if outdated(f):
+            print(f"  ! skipping {f.name}: made before the current brand/pfp.png (old character)")
+            continue
         try:  # full decode: a meme still being written by another process gets skipped, not half-copied
             with Image.open(f) as im:
                 w, h = im.size
@@ -192,7 +202,7 @@ def world_src():
 def world(src):
     """square sky + hill, graded like the pfp: horizon at ~2/3, deep blue sky up top, punchy, oversharpened."""
     im = Image.open(src).convert("RGB")
-    size = 1254
+    size = 2400
     if src == HILL:  # same framing + grade as tools/compose_pfp.py backdrop()
         s = 1.5
         big = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
@@ -305,24 +315,24 @@ def brand():
     # the world (sky + hill, no character), see world_src(). with no source the last wall stays (it's committed with
     # the site), and only a first build with neither falls back to the pfp.
     sky_src = world_src()
-    wall_1600, wall_900 = dest / "wall-1600.jpg", dest / "wall-900.jpg"
-    if sky_src and (stale(wall_1600, sky_src) or stale(wall_900, sky_src)):
+    wall_big, wall_900 = dest / "wall-2400.jpg", dest / "wall-900.jpg"
+    if sky_src and (stale(wall_big, sky_src) or stale(wall_900, sky_src)):
         wall = world(sky_src)
-    elif not wall_1600.is_file():
+    elif not wall_big.is_file():
         wall = Image.open(BRAND / "pfp.png").convert("RGB")
     else:
         wall = None
     if wall is not None:
-        wall.resize((1600, 1600), Image.LANCZOS).save(wall_1600, quality=82, optimize=True, progressive=True)
+        wall.resize((2400, 2400), Image.LANCZOS).save(wall_big, quality=80, optimize=True, progressive=True)
         wall.resize((900, 900), Image.LANCZOS).save(wall_900, quality=80, optimize=True, progressive=True)
-    made = {"brand/wall-1600.jpg": wall_1600, "brand/wall-900.jpg": wall_900,
+    made = {"brand/wall-2400.jpg": wall_big, "brand/wall-900.jpg": wall_900,
             "brand/finger.webp": dest / "finger.webp", "brand/head.png": dest / "head.png", "og.png": ASSETS / "og.png",
             "favicon.ico": ASSETS / "favicon.ico", "favicon-32.png": ASSETS / "favicon-32.png",
             "favicon-64.png": ASSETS / "favicon-64.png", "apple-touch-icon.png": ASSETS / "apple-touch-icon.png",
             "icon-192.png": ASSETS / "icon-192.png", "icon-512.png": ASSETS / "icon-512.png"}
-    if any(stale(p, cut_src, wall_1600) for k, p in made.items() if not k.startswith("brand/wall")):
+    if any(stale(p, cut_src, wall_big) for k, p in made.items() if not k.startswith("brand/wall")):
         cut = trim(Image.open(cut_src).convert("RGBA"))
-        wall = Image.open(wall_1600).convert("RGB")
+        wall = Image.open(wall_big).convert("RGB").resize((1600, 1600), Image.LANCZOS)
         f = cut.copy()
         f.thumbnail((1100, 1100), Image.LANCZOS)
         f.save(dest / "finger.webp", "WEBP", quality=88, method=6)
@@ -340,17 +350,15 @@ def brand():
             sky.resize((size, size), Image.LANCZOS).convert("RGB").save(ASSETS / name, optimize=True)
     for k, p in made.items():
         out[Path(k).stem] = rel(p)
-    # extra poses (brand/poses/*): light webp copies the page uses as illustrations. a pose older than brand/pfp.png
-    # belongs to an earlier version of the character and stays off the site.
+    # extra poses (brand/poses/*): light webp copies the page uses as illustrations (old-character ones stay off)
     poses = {}
     pdir = dest / "poses"
     keep = set()
-    pfp_t = (BRAND / "pfp.png").stat().st_mtime if (BRAND / "pfp.png").is_file() else 0
     if (BRAND / "poses").is_dir():
         for src in sorted((BRAND / "poses").iterdir()):
             if src.suffix.lower() in IMG and not SKIP.search(src.stem):
-                if src.stat().st_mtime < pfp_t:
-                    print(f"  ! skipping pose {src.name}: older than brand/pfp.png (old character)")
+                if outdated(src):
+                    print(f"  ! skipping pose {src.name}: made before the current brand/pfp.png (old character)")
                     continue
                 try:
                     with Image.open(src) as im:

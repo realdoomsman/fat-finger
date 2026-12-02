@@ -71,7 +71,7 @@ a { color: inherit; }
   min-height: 100vh; min-height: 100svh;
   display: grid; place-items: center;
   padding: calc(var(--nav-h) + 6px) 16px 34px;
-  background: #1a5af0 url("assets/brand/wall-1600.jpg") center 73% / cover no-repeat;
+  background: #1a5af0 url("assets/brand/wall-2400.jpg") center 73% / cover no-repeat;
   user-select: none; -webkit-user-select: none;
 }
 .hero::before { /* sun-glare + vignette: the over-sharpened 2001 render look */
