@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://realdoomsman.github.io/fat-finger/sitemap.xml
