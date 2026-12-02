@@ -180,23 +180,35 @@ def gallery(section):
 
 # ------------------------------------------------------------------ brand art
 
+HILL = KIT.parent / "berd-coin" / "brand" / "bliss-empty.png"  # the seamless default hill (read only)
+
+
+def world_src():
+    """the seamless default hill (the same one tools/compose_pfp.py grades for the kit); brand/sky-empty.png is the
+    fallback. either way the wall is committed with the site, so a box without both keeps the last one."""
+    return next((p for p in (HILL, BRAND / "sky-empty.png") if p.is_file()), None)
+
+
 def world(src):
-    """sky-empty.png has a hard light/dark seam down the middle. rebuild it as a smooth blend of its mirrored halves
-    (light clouds on the left fading into the deep blue on the right), then crunch it up a little: 2001 render."""
-    s = np.asarray(Image.open(src).convert("RGB")).astype(np.float32)
-    h, w = s.shape[:2]
-    half = w // 2
-    left, right = s[:, :half], s[:, half:]
-    a = np.concatenate([left, left[:, ::-1]], 1)[:, :w]
-    b = np.concatenate([right[:, ::-1], right], 1)[:, -w:]
-    m = np.clip((np.arange(w) - w * 0.16) / (w * 0.68), 0, 1)
-    m = (m * m * (3 - 2 * m))[None, :, None]
-    img = a * (1 - m) + b * m
-    # the inpainted sky comes out smeared; a touch of grain + unsharp give back some crunchy 2001-render texture
-    grain = np.random.default_rng(7).normal(0, 2.5, (h, w, 1)).astype(np.float32)
-    img = Image.fromarray((img + grain).clip(0, 255).astype(np.uint8))
-    img = ImageEnhance.Color(img).enhance(1.12)
-    return img.filter(ImageFilter.UnsharpMask(radius=2, percent=90, threshold=2))
+    """square sky + hill, graded like the pfp: horizon at ~2/3, deep blue sky up top, punchy, oversharpened."""
+    im = Image.open(src).convert("RGB")
+    size = 1254
+    if src == HILL:  # same framing + grade as tools/compose_pfp.py backdrop()
+        s = 1.5
+        big = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
+        top = int(im.height * 0.488 * s - 0.66 * im.width)
+        x0 = (big.width - im.width) // 2
+        im = big.crop((x0, top, x0 + im.width, top + im.width))
+    im = im.resize((size, size), Image.LANCZOS)
+    im = ImageEnhance.Color(im).enhance(1.75 if src == HILL else 1.12)
+    im = ImageEnhance.Contrast(im).enhance(1.18 if src == HILL else 1.08)
+    if src == HILL:
+        grad = np.clip(1 - np.arange(size) / (size * 0.64), 0, 1) ** 0.8 * 185 / 255
+        deep = np.array([6, 32, 175], np.float32)
+        a = np.asarray(im).astype(np.float32)
+        a = a * (1 - grad[:, None, None]) + deep * grad[:, None, None]
+        im = Image.fromarray(a.clip(0, 255).astype(np.uint8))
+    return im.filter(ImageFilter.UnsharpMask(radius=2.0, percent=110, threshold=2))
 
 
 def cutout():
@@ -290,11 +302,11 @@ def brand():
     dest = ASSETS / "brand"
     dest.mkdir(parents=True, exist_ok=True)
     cut_src = cutout()
-    # the world (sky + hill, no character). made from brand/sky-empty.png when the kit has one; otherwise the last
-    # wall stays (it's committed with the site), and only a first build with neither falls back to the pfp.
-    sky_src = BRAND / "sky-empty.png"
+    # the world (sky + hill, no character), see world_src(). with no source the last wall stays (it's committed with
+    # the site), and only a first build with neither falls back to the pfp.
+    sky_src = world_src()
     wall_1600, wall_900 = dest / "wall-1600.jpg", dest / "wall-900.jpg"
-    if sky_src.is_file() and (stale(wall_1600, sky_src) or stale(wall_900, sky_src)):
+    if sky_src and (stale(wall_1600, sky_src) or stale(wall_900, sky_src)):
         wall = world(sky_src)
     elif not wall_1600.is_file():
         wall = Image.open(BRAND / "pfp.png").convert("RGB")
@@ -328,13 +340,18 @@ def brand():
             sky.resize((size, size), Image.LANCZOS).convert("RGB").save(ASSETS / name, optimize=True)
     for k, p in made.items():
         out[Path(k).stem] = rel(p)
-    # extra poses (brand/poses/*): light webp copies the page uses as illustrations
+    # extra poses (brand/poses/*): light webp copies the page uses as illustrations. a pose older than brand/pfp.png
+    # belongs to an earlier version of the character and stays off the site.
     poses = {}
     pdir = dest / "poses"
     keep = set()
+    pfp_t = (BRAND / "pfp.png").stat().st_mtime if (BRAND / "pfp.png").is_file() else 0
     if (BRAND / "poses").is_dir():
         for src in sorted((BRAND / "poses").iterdir()):
             if src.suffix.lower() in IMG and not SKIP.search(src.stem):
+                if src.stat().st_mtime < pfp_t:
+                    print(f"  ! skipping pose {src.name}: older than brand/pfp.png (old character)")
+                    continue
                 try:
                     with Image.open(src) as im:
                         im.load()

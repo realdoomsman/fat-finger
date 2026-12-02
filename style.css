@@ -224,7 +224,7 @@ a { color: inherit; }
 /* story */
 .story { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
 .story:has(.art[hidden]) { grid-template-columns: 1fr; }
-.art { margin: 0; border: 5px solid #fff; border-radius: 26px; overflow: hidden; box-shadow: 0 0 0 3px var(--ink), 0 10px 0 3px var(--ink), 0 26px 40px rgba(0,0,40,.45); background: #0a35d8; }
+.art { margin: 0; border: 5px solid #fff; border-radius: 26px; overflow: hidden; box-shadow: 0 0 0 3px var(--ink), 0 10px 0 3px var(--ink), 0 26px 40px rgba(0,0,40,.45); background: #1a5af0 url("assets/brand/wall-900.jpg") center 62% / 160% no-repeat; }
 .art img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .tilt-l { transform: rotate(-3deg); }
 .tilt-r { transform: rotate(2.5deg); }

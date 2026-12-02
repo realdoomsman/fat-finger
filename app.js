@@ -164,7 +164,6 @@ const hero = $(".hero-in");
 const countEl = $("#count");
 let presses = Math.max(0, parseInt(store.get(KEY, "0"), 10) || 0);
 let isDown = false;
-let heroVisible = true;
 let lastPress = -1e9;
 
 const fmt = (n) => (n > 999999 ? String(n) : String(n).padStart(6, "0"));
@@ -290,7 +289,7 @@ document.addEventListener("keydown", (e) => {
   const t = e.target;
   const onBtn = t === btn;
   const free = t === document.body || t === document.documentElement || t === null;
-  if (!(onBtn || (free && e.key === " " && heroVisible))) return;
+  if (!(onBtn || (free && e.key === " " && heroOnScreen()))) return;
   e.preventDefault();
   if (e.repeat) return;
   keyHeld = true;
@@ -305,13 +304,18 @@ document.addEventListener("keyup", (e) => {
 });
 window.addEventListener("blur", () => { keyHeld = false; up(); });
 
-new IntersectionObserver((es) => { heroVisible = es[0].isIntersecting; }, { threshold: 0.35 }).observe($(".hero"));
+function heroOnScreen() {
+  const r = btn.getBoundingClientRect();
+  return r.bottom > 0 && r.top < innerHeight;
+}
 
 // ------------------------------------------------------------------ poses + memes
 function poses() {
   const p = (DATA.brand && DATA.brand.poses) || {};
   for (const f of $$("[data-pose]")) {
-    const src = p[f.dataset.pose];
+    const [name, alt] = (f.dataset.pose.split(";").map((s) => s.split("=")).find(([n]) => p[n]) || []);
+    const src = name && p[name];
+    if (src) $("img", f).alt = alt || "";
     if (!src) continue;
     $("img", f).src = src;
     f.hidden = false;

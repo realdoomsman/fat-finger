@@ -13,7 +13,10 @@ window.FINGER = {
   "icon-192": "assets/icon-192.png",
   "icon-512": "assets/icon-512.png",
   "poses": {
-   "point-up": "assets/brand/poses/point-up.webp"
+   "press": "assets/brand/poses/press.webp",
+   "shocked": "assets/brand/poses/shocked.webp",
+   "side": "assets/brand/poses/side.webp",
+   "smug": "assets/brand/poses/smug.webp"
   }
  },
  "memes": [
@@ -23,7 +26,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "hands get the credit. the finger does the work.",
-   "alt": "three hand emoji labelled with diamond, paper and strong under a spotlight. off to the side, fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it, stands next to a buy panel it already pressed. caption: hands get the credit. the finger does the work.",
+   "alt": "three hand emoji labelled with diamond, paper and strong under a spotlight. off to the side, fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body, stands next to a buy panel it already pressed. caption: hands get the credit. the finger does the work.",
    "caption": "everyone talks about hands. the finger does the work.",
    "thumb": "assets/memes/t/01_hands_vs_finger.webp",
    "view": "assets/memes/v/01_hands_vs_finger.webp"
@@ -34,7 +37,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "who pressed buy?",
-   "alt": "a lineup on the hill: a candle chart, a bot terminal, an alpha group chat, a thread guy. at the end, fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it, taller than all of them. caption: who pressed buy?",
+   "alt": "a lineup on the hill: a candle chart, a bot terminal, an alpha group chat, a thread guy. at the end, fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body, taller than all of them. caption: who pressed buy?",
    "caption": "your chart didn't press buy. a finger did.",
    "thumb": "assets/memes/t/02_who_pressed_buy.webp",
    "view": "assets/memes/v/02_who_pressed_buy.webp"
@@ -45,7 +48,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1350,
    "title": "fat fingered.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it on the hill, unbothered, next to a tall stack of green blocks. panels: meant to buy: a little. the finger: a lot. caption: fat fingered.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body on the hill, unbothered, next to a tall stack of green blocks. panels: meant to buy: a little. the finger: a lot. caption: fat fingered.",
    "caption": "meant to buy a little. the finger bought a lot. fat fingered.",
    "thumb": "assets/memes/t/03_fat_fingered.webp",
    "view": "assets/memes/v/03_fat_fingered.webp"
@@ -56,7 +59,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1350,
    "title": "only points up.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it standing big on the hill under a huge blue sky. caption: only points up.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body, smug, standing big on the hill under a huge blue sky. caption: only points up.",
    "caption": "only points up.",
    "thumb": "assets/memes/t/04_only_points_up.webp",
    "view": "assets/memes/v/04_only_points_up.webp"
@@ -67,7 +70,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "fat finger fridays.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it standing next to a white card: fat finger fridays. post ur story. caption it: fat fingered.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body standing next to a white card: fat finger fridays. post ur story. caption it: fat fingered.",
    "caption": "fat finger fridays. post ur story. caption it: fat fingered.",
    "thumb": "assets/memes/t/05_fat_finger_fridays.webp",
    "view": "assets/memes/v/05_fat_finger_fridays.webp"
@@ -78,7 +81,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "press it.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it leaning down with its whole body onto a big green BUY button. caption: press it.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body reaching out to press a short BUY button. caption: press it.",
    "caption": "press it.",
    "thumb": "assets/memes/t/06_press_it.webp",
    "view": "assets/memes/v/06_press_it.webp"
@@ -89,7 +92,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "the finger knows.",
-   "alt": "close-up of the deadpan face of fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it. caption: the finger knows.",
+   "alt": "close-up of the deadpan face of fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body. caption: the finger knows.",
    "caption": "the finger knows.",
    "thumb": "assets/memes/t/07_the_finger_knows.webp",
    "view": "assets/memes/v/07_the_finger_knows.webp"
@@ -100,7 +103,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "finger on the button.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it standing right next to a big red BUY button, arms crossed, staring straight ahead. caption: finger on the button.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body standing right next to a big red BUY button, arms crossed, staring straight ahead. caption: finger on the button.",
    "caption": "finger on the button.",
    "thumb": "assets/memes/t/08_finger_on_the_button.webp",
    "view": "assets/memes/v/08_finger_on_the_button.webp"
@@ -111,7 +114,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "one finger. one press.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it, small and alone in the middle of the hill under a huge sky. caption: one finger. one press.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body, small and alone in the middle of the hill under a huge sky. caption: one finger. one press.",
    "caption": "one finger. one press.",
    "thumb": "assets/memes/t/09_one_finger_one_press.webp",
    "view": "assets/memes/v/09_one_finger_one_press.webp"
@@ -122,7 +125,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "it was always the finger.",
-   "alt": "a climbing green candle chart with no numbers behind fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it. caption: why is this up? it was always the finger.",
+   "alt": "a climbing green candle chart with no numbers behind fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body. caption: why is this up? it was always the finger.",
    "caption": "why is this up? it was always the finger.",
    "thumb": "assets/memes/t/10_it_was_always_the_finger.webp",
    "view": "assets/memes/v/10_it_was_always_the_finger.webp"
@@ -133,7 +136,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "☝",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it on the hill in warm morning light, one small arm pointing up. caption: ☝ (gm).",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body on the hill in warm morning light. caption: ☝ (gm).",
    "caption": "☝",
    "thumb": "assets/memes/t/11_gm.webp",
    "view": "assets/memes/v/11_gm.webp"
@@ -144,7 +147,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "gn. finger on the button.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it on the hill under a starry night sky. caption: gn. finger on the button.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body on the hill under a starry night sky. caption: gn. finger on the button.",
    "caption": "gn. finger on the button.",
    "thumb": "assets/memes/t/12_gn.webp",
    "view": "assets/memes/v/12_gn.webp"
@@ -155,10 +158,9 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "talking about the finger.",
-   "alt": "two panel meme. top: hand emoji with a red x, text: talking about hands. bottom: fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it with a green check, text: talking about the finger.",
+   "alt": "two panel meme. top: hand emoji with a red x, text: talking about hands. bottom: fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body with a green check, text: talking about the finger.",
    "caption": "everyone talks about hands. nobody talks about the finger.",
-   "thumb": "assets/memes/t/13_two_panel.webp",
-   "view": "assets/memes/v/13_two_panel.webp"
+   "thumb": "assets/memes/t/13_two_panel.webp"
   },
   {
    "src": "assets/memes/14_levels.png",
@@ -166,7 +168,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1350,
    "title": "levels.",
-   "alt": "four-level expanding meme. your analysis (a chart), your bot (a terminal), your alpha group (a chat), and glowing brightest at the bottom, fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it.",
+   "alt": "four-level expanding meme. your analysis (a chart), your bot (a terminal), your alpha group (a chat), and glowing brightest at the bottom, fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body.",
    "caption": "your chart didn't press buy. your bot didn't. your alpha group didn't. a finger did.",
    "thumb": "assets/memes/t/14_levels.webp",
    "view": "assets/memes/v/14_levels.webp"
@@ -177,7 +179,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "are you sure?",
-   "alt": "a confirm buy popup reading are you sure?. fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it is already pressing yes.",
+   "alt": "a confirm buy popup reading are you sure?. fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body is already pressing yes.",
    "caption": "are you sure? the finger already pressed.",
    "thumb": "assets/memes/t/15_are_you_sure.webp",
    "view": "assets/memes/v/15_are_you_sure.webp"
@@ -188,7 +190,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "the fingers.",
-   "alt": "dozens of copies of fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it standing all over the green hill. caption: the fingers.",
+   "alt": "dozens of copies of fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body standing all over the green hill. caption: the fingers.",
    "caption": "the fingers.",
    "thumb": "assets/memes/t/16_the_fingers.webp",
    "view": "assets/memes/v/16_the_fingers.webp"
@@ -199,7 +201,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1350,
    "title": "how we talk.",
-   "alt": "a glossary card next to fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it: ☝ = gm, press it., fat fingered., the finger knows., it was always the finger., finger on the button., only points up., the fingers.",
+   "alt": "a glossary card next to fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body: ☝ = gm, press it., fat fingered., the finger knows., it was always the finger., finger on the button., only points up., the fingers.",
    "caption": "how the fingers talk. ☝",
    "thumb": "assets/memes/t/17_how_we_talk.webp",
    "view": "assets/memes/v/17_how_we_talk.webp"
@@ -210,7 +212,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "the finger knows.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it, slightly tilted, deadpan. small caption: the finger knows.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body, with a smug half-lidded look, big and slightly tilted. small caption: the finger knows.",
    "caption": "the finger knows.",
    "thumb": "assets/memes/t/18_smug.webp",
    "view": "assets/memes/v/18_smug.webp"
@@ -221,7 +223,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "3am. finger on the button.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it at a dark desk at 3am, lit by three monitors of green candles. caption: 3am. finger on the button.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body at a dark desk at 3am, lit by three monitors of green candles. caption: 3am. finger on the button.",
    "caption": "3am. finger on the button.",
    "thumb": "assets/memes/t/19_3am.webp"
   },
@@ -231,7 +233,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "the finger already pressed.",
-   "alt": "hand emoji around a meeting table under a strategy board. at the end, fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it next to a buy panel already pressed. caption: the hands had a meeting about the strategy. the finger already pressed.",
+   "alt": "hand emoji around a meeting table under a strategy board. at the end, fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body next to a buy panel already pressed. caption: the hands had a meeting about the strategy. the finger already pressed.",
    "caption": "the hands had a meeting about the strategy. the finger already pressed.",
    "thumb": "assets/memes/t/20_the_meeting.webp"
   },
@@ -241,7 +243,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1350,
    "title": "every trade in history ends here.",
-   "alt": "a chain of steps: research, the chart, signals, the thread, group chat, the call. it all ends at fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it pressing one big BUY button. caption: every trade in history ends here.",
+   "alt": "a chain of steps: research, the chart, signals, the thread, group chat, the call. it all ends at fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body reaching out to press a short BUY button. caption: every trade in history ends here.",
    "caption": "every trade in history ends with one press.",
    "thumb": "assets/memes/t/21_every_trade.webp",
    "view": "assets/memes/v/21_every_trade.webp"
@@ -252,7 +254,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "the finger knew better.",
-   "alt": "an order ticket where the amount has one extra zero, circled in red, next to fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it. caption: meant to type one zero. the finger knew better.",
+   "alt": "an order ticket where the amount has one extra zero, circled in red, next to fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body. caption: meant to type one zero. the finger knew better.",
    "caption": "meant to type one zero. the finger knew better. fat fingered.",
    "thumb": "assets/memes/t/22_order_ticket.webp",
    "view": "assets/memes/v/22_order_ticket.webp"
@@ -263,7 +265,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "every floor is up.",
-   "alt": "an elevator panel where every button says BUY. fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it is pressing one. caption: every floor is up.",
+   "alt": "an elevator panel where every button says BUY. fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body is pressing one. caption: every floor is up.",
    "caption": "every floor is up. ☝",
    "thumb": "assets/memes/t/23_elevator.webp",
    "view": "assets/memes/v/23_elevator.webp"
@@ -274,7 +276,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1350,
    "title": "nobody talks about the finger.",
-   "alt": "tweet-style text: everyone talks about hands. diamond hands. paper hands. strong hands. nobody talks about the finger. below, fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it on the hill.",
+   "alt": "tweet-style text: everyone talks about hands. diamond hands. paper hands. strong hands. nobody talks about the finger. below, fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body on the hill.",
    "caption": "nobody talks about the finger.",
    "thumb": "assets/memes/t/24_everyone_talks_hands.webp",
    "view": "assets/memes/v/24_everyone_talks_hands.webp"
@@ -285,7 +287,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1350,
    "title": "behind every bot: one finger.",
-   "alt": "tweet-style text: behind every bot, every chart, every call: one finger. below, fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it standing next to a phone trading screen.",
+   "alt": "tweet-style text: behind every bot, every chart, every call: one finger. below, fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body standing next to a phone trading screen.",
    "caption": "behind every bot, every chart, every call: one finger.",
    "thumb": "assets/memes/t/25_behind_every_bot.webp",
    "view": "assets/memes/v/25_behind_every_bot.webp"
@@ -296,7 +298,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "fat fingered.",
-   "alt": "an imageboard-style greentext with a thumbnail of fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it: be me, decide to buy a little, the finger keeps pressing, bought a lot, feel nothing but conviction. the finger knew before i did. fat fingered. stamped: meme. not a real post.",
+   "alt": "an imageboard-style greentext with a thumbnail of fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body: be me, decide to buy a little, the finger keeps pressing, bought a lot, feel nothing but conviction. the finger knew before i did. fat fingered. stamped: meme. not a real post.",
    "caption": "the finger knew before i did. fat fingered. (meme. not a real post.)",
    "thumb": "assets/memes/t/26_greentext.webp"
   },
@@ -306,10 +308,9 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "the real trader.",
-   "alt": "four panels: the analyst (a chat), the bot (a terminal), the chart (candles), and the real trader: fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it.",
+   "alt": "four panels: the analyst (a chat), the bot (a terminal), the chart (candles), and the real trader: fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body.",
    "caption": "the finger is the real trader behind every bot and every chart.",
-   "thumb": "assets/memes/t/27_the_real_trader.webp",
-   "view": "assets/memes/v/27_the_real_trader.webp"
+   "thumb": "assets/memes/t/27_the_real_trader.webp"
   },
   {
    "src": "assets/memes/28_launch_button.png",
@@ -317,7 +318,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "the launch button doesn't press itself.",
-   "alt": "a big red button labelled LAUNCH next to fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it. caption: the launch button doesn't press itself.",
+   "alt": "a big red button labelled LAUNCH next to fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body. caption: the launch button doesn't press itself.",
    "caption": "the launch button doesn't press itself.",
    "thumb": "assets/memes/t/28_launch_button.webp",
    "view": "assets/memes/v/28_launch_button.webp"
@@ -328,7 +329,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "fat fingered. unbothered.",
-   "alt": "a candle chart ending in one huge green candle, no numbers. fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it stands in front, arms crossed. caption: fat fingered. unbothered.",
+   "alt": "a candle chart ending in one huge green candle, no numbers. fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body stands in front, arms crossed. caption: fat fingered. unbothered.",
    "caption": "fat fingered. unbothered.",
    "thumb": "assets/memes/t/29_unbothered.webp",
    "view": "assets/memes/v/29_unbothered.webp"
@@ -339,7 +340,7 @@ window.FINGER = {
    "w": 1080,
    "h": 1080,
    "title": "one press.",
-   "alt": "fat finger, a chunky human index finger with dot eyes, a flat frown, crossed arms and 'finger' written on it standing next to a giant phone showing a buy screen. caption: one press.",
+   "alt": "fat finger, a smooth tan toy finger character with a nail on top, two dot eyes, a flat deadpan frown, knuckle lines, tube arms crossed and 'finger' written on its body standing next to a giant phone showing a buy screen. caption: one press.",
    "caption": "one press. ☝",
    "thumb": "assets/memes/t/30_phone.webp",
    "view": "assets/memes/v/30_phone.webp"
