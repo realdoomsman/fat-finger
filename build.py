@@ -227,7 +227,7 @@ def cutout():
     whole. to redo it after new art lands, delete brand/finger-cut.png and re-run."""
     pfp, cut = BRAND / "pfp.png", BRAND / "finger-cut.png"
     if cut.is_file():
-        if pfp.is_file() and cut.stat().st_mtime < pfp.stat().st_mtime:
+        if outdated(cut):
             print("  ! brand/finger-cut.png is older than brand/pfp.png; delete it to re-cut from the new pfp")
         return cut
     import os
