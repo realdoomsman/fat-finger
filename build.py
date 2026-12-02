@@ -209,6 +209,7 @@ def world(src):
         top = int(im.height * 0.488 * s - 0.66 * im.width)
         x0 = (big.width - im.width) // 2
         im = big.crop((x0, top, x0 + im.width, top + im.width))
+        im = im.filter(ImageFilter.GaussianBlur(1.4))  # the source's hill edge is stair-stepped; soften before upscaling
     im = im.resize((size, size), Image.LANCZOS)
     im = ImageEnhance.Color(im).enhance(1.75 if src == HILL else 1.12)
     im = ImageEnhance.Contrast(im).enhance(1.18 if src == HILL else 1.08)
